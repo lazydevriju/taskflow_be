@@ -1,0 +1,51 @@
+{
+  "name": "ticketing_be",
+  "version": "1.0.0",
+  "description": "Task management software via ticketing",
+  "main": "app.js",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=dev nodemon app.js",
+    "uat": "cross-env NODE_ENV=uat nodemon app.js",
+    "prod": "cross-env NODE_ENV=prod node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbs1972/ticketing_be.git"
+  },
+  "keywords": [
+    "Node",
+    "JS",
+    "MongoDB"
+  ],
+  "author": "Jayanta B. Sen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jbs1972/ticketing_be/issues"
+  },
+  "homepage": "https://github.com/jbs1972/ticketing_be#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "config": "^4.4.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.2",
+    "helmet": "^8.2.0",
+    "joi": "18.2.1",
+    "joi-objectid": "^4.0.2",
+    "joi-password-complexity": "^5.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "lodash": "^4.17.23",
+    "mongoose": "^9.6.1",
+    "morgan": "^1.10.1",
+    "multer": "^2.2.0",
+    "nodemailer": "^8.0.2",
+    "socket.io": "^4.8.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.14"
+  }
+}
